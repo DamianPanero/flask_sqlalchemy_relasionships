@@ -1,0 +1,20 @@
+
+{
+  "experimentos": [
+    {
+      "nombre": "Titulación ácido-base",
+      "reactivos": [
+        {"nombre": "HCl", "cantidad": "100ml 0.1M"},
+        {"nombre": "NaOH", "cantidad": "50ml 0.1M"},
+        {"nombre": "Fenolftaleína", "cantidad": "3 gotas"}
+      ]
+    },
+    {
+      "nombre": "Cristalización",
+      "reactivos": [
+        {"nombre": "NaCl", "cantidad": "50g"},
+        {"nombre": "Agua destilada", "cantidad": "200ml"}
+      ]
+    }
+  ]
+}
